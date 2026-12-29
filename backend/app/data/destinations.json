@@ -1,0 +1,124 @@
+
+[
+  {
+    "id": 1,
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "latitude": 32.2432,
+    "longitude": 77.1892,
+    "categories": ["mountains", "adventure", "nature", "photography"],
+    "best_seasons": ["March", "April", "May", "June", "October", "November"],
+    "daily_budget_per_person": {"min": 1200, "max": 2500},
+    "description": "Himalayan destination known for mountain scenery, adventure activities and scenic valleys."
+  },
+  {
+    "id": 2,
+    "name": "Kasol",
+    "state": "Himachal Pradesh",
+    "latitude": 32.0100,
+    "longitude": 77.3149,
+    "categories": ["mountains", "nature", "adventure", "food"],
+    "best_seasons": ["March", "April", "May", "June", "September", "October"],
+    "daily_budget_per_person": {"min": 900, "max": 2000},
+    "description": "Parvati Valley destination popular for riverside stays, trekking and cafés."
+  },
+  {
+    "id": 3,
+    "name": "Shimla",
+    "state": "Himachal Pradesh",
+    "latitude": 31.1048,
+    "longitude": 77.1734,
+    "categories": ["mountains", "heritage", "shopping", "nature"],
+    "best_seasons": ["March", "April", "May", "June", "September", "October"],
+    "daily_budget_per_person": {"min": 1200, "max": 2500},
+    "description": "Hill station known for colonial architecture, mountain views and the Mall Road."
+  },
+  {
+    "id": 4,
+    "name": "Dharamshala",
+    "state": "Himachal Pradesh",
+    "latitude": 32.2190,
+    "longitude": 76.3234,
+    "categories": ["mountains", "nature", "culture", "photography"],
+    "best_seasons": ["March", "April", "May", "June", "September", "October"],
+    "daily_budget_per_person": {"min": 1000, "max": 2200},
+    "description": "Mountain destination known for Tibetan culture, monasteries and views of the Dhauladhar range."
+  },
+  {
+    "id": 5,
+    "name": "Lonavala",
+    "state": "Maharashtra",
+    "latitude": 18.7546,
+    "longitude": 73.4062,
+    "categories": ["nature", "mountains", "adventure", "photography"],
+    "best_seasons": ["June", "July", "August", "September", "October", "November"],
+    "daily_budget_per_person": {"min": 800, "max": 1800},
+    "description": "Western Ghats getaway known for monsoon scenery, forts, waterfalls and viewpoints."
+  },
+  {
+    "id": 6,
+    "name": "Mahabaleshwar",
+    "state": "Maharashtra",
+    "latitude": 17.9237,
+    "longitude": 73.6586,
+    "categories": ["nature", "mountains", "food", "photography"],
+    "best_seasons": ["October", "November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 1000, "max": 2200},
+    "description": "Hill station famous for viewpoints, strawberry farms and pleasant weather."
+  },
+  {
+    "id": 7,
+    "name": "Matheran",
+    "state": "Maharashtra",
+    "latitude": 18.9866,
+    "longitude": 73.2710,
+    "categories": ["nature", "mountains", "heritage", "photography"],
+    "best_seasons": ["October", "November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 900, "max": 2000},
+    "description": "Vehicle-restricted hill station known for forest trails and scenic viewpoints."
+  },
+  {
+    "id": 8,
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "categories": ["heritage", "history", "food", "shopping", "culture"],
+    "best_seasons": ["October", "November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 1200, "max": 2500},
+    "description": "Pink City known for forts, palaces, traditional markets and Rajasthani cuisine."
+  },
+  {
+    "id": 9,
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "categories": ["heritage", "history", "culture", "photography", "food"],
+    "best_seasons": ["September", "October", "November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 1400, "max": 2800},
+    "description": "Lake city known for palaces, lakeside experiences and historic architecture."
+  },
+  {
+    "id": 10,
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "latitude": 26.9157,
+    "longitude": 70.9083,
+    "categories": ["heritage", "adventure", "history", "culture", "photography"],
+    "best_seasons": ["October", "November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 1400, "max": 2800},
+    "description": "Golden City known for its desert fort, sandstone architecture and desert experiences."
+  },
+  {
+    "id": 11,
+    "name": "North Goa",
+    "state": "Goa",
+    "latitude": 15.5167,
+    "longitude": 73.8667,
+    "categories": ["beaches", "food", "adventure", "shopping", "nightlife"],
+    "best_seasons": ["November", "December", "January", "February", "March"],
+    "daily_budget_per_person": {"min": 1400, "max": 3000},
+    "description": "Coastal region known for lively beaches, markets, cafés and water activities."
+  }
+]

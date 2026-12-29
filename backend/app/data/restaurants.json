@@ -1,0 +1,1296 @@
+[
+  {
+    "id": 301,
+    "destination_id": 1,
+    "name": "Lakshmi Dhaba",
+    "category": "dhaba",
+    "cuisine": [
+      "North Indian",
+      "Vegetarian",
+      "Thali"
+    ],
+    "area": "Model Town, Siyal",
+    "address": "House No. 243, Model Town, Siyal, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "groups"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 302,
+    "destination_id": 1,
+    "name": "Sharma Dhaba",
+    "category": "dhaba",
+    "cuisine": [
+      "North Indian",
+      "Indian",
+      "Vegetarian"
+    ],
+    "area": "Old Manali, Clubhouse Road",
+    "address": "Near Club House Bridge, Clubhouse Road, Old Manali, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 303,
+    "destination_id": 1,
+    "name": "Madras Cafe",
+    "category": "restaurant",
+    "cuisine": [
+      "South Indian",
+      "Vegetarian"
+    ],
+    "area": "Ram Bagh, Siyal",
+    "address": "1, Ram Bagh, Log Huts Road, Siyal, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "vegetarian"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 304,
+    "destination_id": 1,
+    "name": "Southern Souls Cafe",
+    "category": "vegetarian_restaurant",
+    "cuisine": [
+      "South Indian",
+      "Vegetarian",
+      "Vegan"
+    ],
+    "area": "Hadimba Temple Road, Siyal",
+    "address": "Beside Government Primary School, Hadimba Temple Road, Siyal, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "brunch",
+      "lunch",
+      "vegetarian"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 305,
+    "destination_id": 1,
+    "name": "Johnson's Cafe",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Continental",
+      "Italian",
+      "European",
+      "Indian"
+    ],
+    "area": "Circuit House Road, Siyal",
+    "address": "Circuit House Road, Siyal, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "comfort",
+    "suitable_for": [
+      "lunch",
+      "dinner",
+      "couples",
+      "families"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 306,
+    "destination_id": 2,
+    "name": "The Evergreen",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Israeli",
+      "Italian",
+      "Indian",
+      "Continental"
+    ],
+    "area": "Manikaran Road, New Kasol",
+    "address": "Near Forest Rest House, Manikaran Road, Kasol, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "groups"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 307,
+    "destination_id": 2,
+    "name": "MoonDance Kasol Cafe and Bar",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Italian",
+      "Israeli",
+      "Continental",
+      "Bakery"
+    ],
+    "area": "Near Kasol Bridge",
+    "address": "Near Bridge, Kasol, Sosan, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "groups"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 308,
+    "destination_id": 2,
+    "name": "Pinewood Dhaba",
+    "category": "dhaba",
+    "cuisine": [
+      "North Indian",
+      "Indian",
+      "Snacks"
+    ],
+    "area": "Manikaran Road",
+    "address": "Manikaran Road, Kasol, Sosan, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 309,
+    "destination_id": 2,
+    "name": "Bistro Nirvana Kasol",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Continental",
+      "Italian",
+      "Breakfast"
+    ],
+    "area": "Main Market",
+    "address": "Zostel, Main Market, 1 Kanawar Road, Kasol, Sosan, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 310,
+    "destination_id": 2,
+    "name": "Hari Om Pure Veg Cafe",
+    "category": "vegetarian_restaurant",
+    "cuisine": [
+      "North Indian",
+      "Vegetarian",
+      "Jain-friendly options"
+    ],
+    "area": "Near Kasol Bus Stand",
+    "address": "Near Bus Stand and ATM, Kasol, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "vegetarian"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 311,
+    "destination_id": 3,
+    "name": "Wake & Bake",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Continental",
+      "French",
+      "Cafe"
+    ],
+    "area": "Mall Road, Middle Bazar",
+    "address": "34/1, Mall Road, Middle Bazar, The Mall, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "brunch",
+      "lunch",
+      "couples"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 312,
+    "destination_id": 3,
+    "name": "Indian Coffee House",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "South Indian",
+      "Indian",
+      "Coffee"
+    ],
+    "area": "Mall Road, Lower Bazar",
+    "address": "1, The Mall Road, Lower Bazar, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "breakfast",
+      "snacks",
+      "vegetarian"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 313,
+    "destination_id": 3,
+    "name": "Himachali Rasoi",
+    "category": "restaurant",
+    "cuisine": [
+      "Himachali",
+      "North Indian",
+      "Vegetarian"
+    ],
+    "area": "Middle Bazar",
+    "address": "54, Mall Road, Middle Bazar, The Mall, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "budget",
+    "suitable_for": [
+      "lunch",
+      "dinner",
+      "vegetarian",
+      "local_cuisine"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 314,
+    "destination_id": 3,
+    "name": "Cafe Simla Times",
+    "category": "cafe_restaurant",
+    "cuisine": [
+      "Italian",
+      "Continental",
+      "Indian",
+      "Chinese"
+    ],
+    "area": "Hotel Willow Banks, Mall Road",
+    "address": "Hotel Willow Banks premises, Mall Road, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "lunch",
+      "dinner",
+      "couples",
+      "groups"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 315,
+    "destination_id": 3,
+    "name": "Cafe Honey Hut",
+    "category": "cafe",
+    "cuisine": [
+      "Cafe",
+      "Bakery",
+      "Desserts",
+      "Beverages"
+    ],
+    "area": "Middle Bazar, Mall Road",
+    "address": "70, Middle Bazar, The Mall, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "price_per_person": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "status": "not_verified"
+    },
+    "budget_category": "mid_range",
+    "suitable_for": [
+      "breakfast",
+      "snacks",
+      "desserts",
+      "vegetarian"
+    ],
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 316,
+    "destination_id": 4,
+    "name": "Tibet Kitchen",
+    "area": "Main Square, McLeod Ganj",
+    "address": "House #1, Main Square, Jogiwara Road, McLeod Ganj, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Tibetan",
+      "Asian",
+      "Chinese"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 317,
+    "destination_id": 4,
+    "name": "Nick's Italian Kitchen",
+    "area": "Bhagsunag Road, McLeod Ganj",
+    "address": "Bhagsunag Road, McLeod Ganj, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Italian",
+      "Continental"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 318,
+    "destination_id": 4,
+    "name": "Jimmy's Italian Kitchen",
+    "area": "McLeod Ganj",
+    "address": "McLeod Ganj, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Italian",
+      "Continental",
+      "Pizza"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 319,
+    "destination_id": 4,
+    "name": "Moonpeak Deli",
+    "area": "Temple Road, McLeod Ganj",
+    "address": "Temple Road, McLeod Ganj, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Cafe",
+      "Indian",
+      "Himachali"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 320,
+    "destination_id": 4,
+    "name": "Four Season Cafe",
+    "area": "Jogiwara Road, McLeod Ganj",
+    "address": "Jogiwara Road, McLeod Ganj, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Tibetan",
+      "Cafe",
+      "Indian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 321,
+    "destination_id": 5,
+    "name": "German Bakery Lonavala",
+    "area": "Tungarli",
+    "address": "Coover Castle Road, opposite Hotel Dreamland Lane, Tungarli, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Cafe",
+      "Bakery",
+      "Continental",
+      "Italian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 322,
+    "destination_id": 5,
+    "name": "Markaiz",
+    "area": "Ryewoods",
+    "address": "Above Cooper's Fudge, opposite Viner Resort, Ryewoods, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Continental",
+      "Cafe",
+      "Parsi",
+      "Bakery"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 323,
+    "destination_id": 5,
+    "name": "Pranaam Pure Veg",
+    "area": "Near Lonavala ST Stand",
+    "address": "Kelkar Building, near ST Stand, Gawliwada, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "North Indian",
+      "South Indian",
+      "Chinese"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 324,
+    "destination_id": 5,
+    "name": "Buvanchi Misal",
+    "area": "Arsiwalla Villa",
+    "address": "Behind Fariyas Resort, Arsiwalla Villa, Lonavala, Maharashtra, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Maharashtrian",
+      "Street Food"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 325,
+    "destination_id": 5,
+    "name": "Quattro Bistro",
+    "area": "New Tungarli Road",
+    "address": "New Tungarli Road, opposite Ashoka Hotel, near Tata Camp, Lonavala, Maharashtra 410403, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Italian",
+      "Mexican",
+      "Cafe"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 326,
+    "destination_id": 6,
+    "name": "Cafe Peter Mahabaleshwar",
+    "area": "Masjid Road",
+    "address": "Adurjee House, 73, Masjid Road, near Petrol Pump, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Cafe",
+      "Vegetarian",
+      "Korean",
+      "Italian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 327,
+    "destination_id": 6,
+    "name": "Mapro Garden Cafe",
+    "area": "Gureghar",
+    "address": "15/1B, Gureghar, Panchgani-Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Cafe",
+      "Vegetarian",
+      "Fast Food",
+      "Desserts"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 328,
+    "destination_id": 6,
+    "name": "Food Studio Pure Veg",
+    "area": "Nakinda",
+    "address": "Panchgani-Mahabaleshwar Road, Nakinda Bus Stop, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Gujarati",
+      "North Indian",
+      "South Indian",
+      "Punjabi"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 329,
+    "destination_id": 6,
+    "name": "Garden Ice Cream Restaurant",
+    "area": "Lingmala",
+    "address": "Panchgani-Mahabaleshwar Road, Lingmala, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Indian",
+      "Desserts",
+      "Ice Cream",
+      "Vegetarian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 330,
+    "destination_id": 6,
+    "name": "Shivshahi Restaurant",
+    "area": "Panchgani-Mahabaleshwar Road",
+    "address": "Panchgani-Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Indian",
+      "Maharashtrian",
+      "Family Dining"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 331,
+    "destination_id": 7,
+    "name": "Ganesha's Refreshment",
+    "area": "M.G. Road",
+    "address": "M.G. Road, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Parsi",
+      "Goan",
+      "Continental",
+      "Cafe"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 332,
+    "destination_id": 7,
+    "name": "Amantran Corner",
+    "area": "Kotwal Road Shopping Centre",
+    "address": "Veer Hutatma Bhai Kotwal Road Shopping Centre, opposite Sai Heet Hotel, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Indian",
+      "Malvani",
+      "Seafood"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 333,
+    "destination_id": 7,
+    "name": "Garden View Restaurant",
+    "area": "Kapadia Market",
+    "address": "Kapadia Market, near N'Lord's Garden, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "North Indian",
+      "Punjabi",
+      "Chinese",
+      "Vegetarian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 334,
+    "destination_id": 7,
+    "name": "Kumar Plaza Restaurant",
+    "area": "Mahatma Gandhi Road",
+    "address": "Mahatma Gandhi Road, opposite Telephone Exchange, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Italian",
+      "Chinese",
+      "Indian"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 335,
+    "destination_id": 7,
+    "name": "Ketkar's Restaurant",
+    "area": "Main Market",
+    "address": "Main Market, near Matheran Railway Station, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "cuisine": [
+      "Maharashtrian",
+      "Indian",
+      "Vegetarian",
+      "Breakfast"
+    ],
+    "average_meal_cost": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 336,
+    "destination_id": 8,
+    "name": "Laxmi Misthan Bhandar (LMB)",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian Sweets"
+    ],
+    "category": "restaurant",
+    "area": "Johari Bazaar",
+    "address": "98-99, Johari Bazaar Road, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Rajasthani Thali",
+      "Ghewar",
+      "Dahi Vada"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 337,
+    "destination_id": 8,
+    "name": "Rawat Mishthan Bhandar",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Street Food"
+    ],
+    "category": "casual_dining",
+    "area": "Sindhi Camp",
+    "address": "Station Road, opposite Polo Victory Cinema, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Pyaaz Kachori",
+      "Mawa Kachori",
+      "Mirchi Vada"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 338,
+    "destination_id": 8,
+    "name": "Handi Restaurant",
+    "cuisine": [
+      "Rajasthani",
+      "Mughlai",
+      "North Indian"
+    ],
+    "category": "restaurant",
+    "area": "MI Road",
+    "address": "Mirza Ismail Road, opposite GPO, C Scheme, Jaipur, Rajasthan 302001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Jungli Maas",
+      "Handi Gosht"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 339,
+    "destination_id": 8,
+    "name": "Govindam Retreat",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Vegetarian"
+    ],
+    "category": "restaurant",
+    "area": "Gangori Bazaar",
+    "address": "Rajamal Ka Talab Road, near Govind Dev Ji Temple, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Royal Rajasthani Thali",
+      "Dal Baati Churma",
+      "Gatte Ki Sabzi"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 340,
+    "destination_id": 8,
+    "name": "Spice Court",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian"
+    ],
+    "category": "fine_dining",
+    "area": "Civil Lines",
+    "address": "Jacob Road, Achrol House Colony, Civil Lines, Jaipur, Rajasthan 302006, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Jungli Maas",
+      "Keema Baati"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 341,
+    "destination_id": 9,
+    "name": "Natraj Dining Hall and Restaurant",
+    "cuisine": [
+      "Rajasthani",
+      "Gujarati",
+      "North Indian"
+    ],
+    "category": "casual_dining",
+    "area": "City Station Road",
+    "address": "22-24, City Station Road, Shivaji Nagar, Udaipur, Rajasthan 313001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Rajasthani Thali",
+      "Gujarati Thali",
+      "Dal Baati Churma"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 342,
+    "destination_id": 9,
+    "name": "Krishna Dal Bati Restro",
+    "cuisine": [
+      "Rajasthani",
+      "Vegetarian"
+    ],
+    "category": "casual_dining",
+    "area": "Gulab Bagh",
+    "address": "17, Jal Darshan Market, Hotel Green View Street, Gulab Bagh Road, Udaipur, Rajasthan 313001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Dal Baati Churma",
+      "Rajasthani Thali"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 343,
+    "destination_id": 9,
+    "name": "1559 AD",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Continental",
+      "Italian"
+    ],
+    "category": "fine_dining",
+    "area": "Fateh Sagar",
+    "address": "P P Singhal Marg, near Fateh Sagar Lake, Udaipur, Rajasthan 313004, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Rajasthani Thali",
+      "North Indian Specialities"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 344,
+    "destination_id": 9,
+    "name": "Restaurant Harigarh",
+    "cuisine": [
+      "North Indian",
+      "Rajasthani",
+      "Continental"
+    ],
+    "category": "fine_dining",
+    "area": "Hanuman Ghat",
+    "address": "Ambrai Road, outside Chandpole, Hanuman Ghat, Udaipur, Rajasthan 313004, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Paneer Dishes",
+      "North Indian Curries"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 345,
+    "destination_id": 9,
+    "name": "GHATI PE",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian"
+    ],
+    "category": "rooftop_restaurant",
+    "area": "Ambavgarh",
+    "address": "Radaji Chowk, near Ayurvedic College, Ambavgarh, Udaipur, Rajasthan 313004, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Rajasthani Specialities",
+      "North Indian Curries"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 346,
+    "destination_id": 10,
+    "name": "Angaara Restaurant & Cafe",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian"
+    ],
+    "category": "rooftop_restaurant",
+    "area": "Jaisalmer Fort",
+    "address": "Near Rani Ka Mahal, inside Fort Road, Khejer Para, Manak Chowk, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Rajasthani Curries",
+      "Indian Thali"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 347,
+    "destination_id": 10,
+    "name": "Restaurant Romany",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian"
+    ],
+    "category": "rooftop_restaurant",
+    "area": "Dhibba Para",
+    "address": "Rooftop, Hotel Chirag Haveli, Fort Road, Dhibba Para, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Rajasthani Thali",
+      "Ker Sangri"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 348,
+    "destination_id": 10,
+    "name": "Prithvi Restaurant",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian"
+    ],
+    "category": "rooftop_restaurant",
+    "area": "Kalakar Colony",
+    "address": "Hotel Prithvi Palace rooftop, Kalakar Colony, Malka Pol, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Rajasthani Thali",
+      "North Indian Curries"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 349,
+    "destination_id": 10,
+    "name": "The Lal Garh Restaurant",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Indian"
+    ],
+    "category": "rooftop_restaurant",
+    "area": "Kalakar Colony",
+    "address": "Patwa Haveli Road, Kalakar Colony, Sadar Bazar, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Laal Maas",
+      "Ker Sangri",
+      "Dal Baati Churma"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 350,
+    "destination_id": 10,
+    "name": "Thakur Ji - Pure Veg Restaurant",
+    "cuisine": [
+      "Rajasthani",
+      "North Indian",
+      "Vegetarian"
+    ],
+    "category": "vegetarian_restaurant",
+    "area": "Dhibba Para",
+    "address": "Fort Parking, Shiv Road, near Jaisalmer Haat Bazar, Dhibba Para, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Rajasthani Thali",
+      "Paneer Dishes",
+      "Dal"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 351,
+    "destination_id": 11,
+    "name": "Vinayak Family Restaurant",
+    "cuisine": [
+      "Goan",
+      "Seafood",
+      "Indian"
+    ],
+    "category": "casual_dining",
+    "area": "Assagao",
+    "address": "House No. 278, Socol Vaddo, Assagao, Goa 403507, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Goan Fish Thali",
+      "Fish Curry Rice",
+      "Prawn Rawa Fry"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 352,
+    "destination_id": 11,
+    "name": "The Fisherman's Wharf Calangute",
+    "cuisine": [
+      "Goan",
+      "Seafood",
+      "Indian"
+    ],
+    "category": "fine_dining",
+    "area": "Calangute",
+    "address": "H. No. 2/35B, Naika Waddo, Calangute, Goa 403516, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Goan Seafood",
+      "Fish Curry",
+      "Seafood Platters"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 353,
+    "destination_id": 11,
+    "name": "Fat Fish",
+    "cuisine": [
+      "Goan",
+      "Seafood",
+      "North Indian",
+      "Continental"
+    ],
+    "category": "casual_dining",
+    "area": "Arpora",
+    "address": "Calangute-Arpora Road, Agar Vaddo, Arpora, Goa 403516, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Fish Thali",
+      "Stuffed Crab",
+      "Kingfish Recheado"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 354,
+    "destination_id": 11,
+    "name": "Anand Sea Food Bar & Restaurant",
+    "cuisine": [
+      "Goan",
+      "Seafood",
+      "Indian"
+    ],
+    "category": "casual_dining",
+    "area": "Anjuna",
+    "address": "Vagator, Chivar, Anjuna, Goa 403509, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Kingfish Thali",
+      "Prawn Curry",
+      "Crab Dishes"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 355,
+    "destination_id": 11,
+    "name": "Calamari Bathe & Binge",
+    "cuisine": [
+      "Seafood",
+      "Goan",
+      "Continental",
+      "Italian"
+    ],
+    "category": "beach_restaurant",
+    "area": "Candolim",
+    "address": "Survey No. 115/9, opposite Santana Beach Resort, Dando Beach, Candolim, Goa 403515, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "average_cost_for_two": null,
+    "signature_dishes": [
+      "Seafood Platters",
+      "Goan Seafood",
+      "Pizza"
+    ],
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  }
+]

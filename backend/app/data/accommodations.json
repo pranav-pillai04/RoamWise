@@ -1,0 +1,1231 @@
+[
+  {
+    "id": 201,
+    "destination_id": 1,
+    "name": "The Hosteller Manali, Old Manali",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Old Manali, Log Huts Area",
+    "address": "Log Huts Area Road, Old Manali, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "verified_amenities": [
+      "Wi-Fi",
+      "common_area",
+      "parking",
+      "front_desk",
+      "housekeeping"
+    ],
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.thehosteller.com/hostels/the-hosteller-old-manali/",
+    "source_url": "https://www.thehosteller.com/hostels/the-hosteller-old-manali/",
+    "verification_status": "property_and_location_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 202,
+    "destination_id": 1,
+    "name": "Zostel Old Manali, Goshal Road",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Old Manali, Goshal Road",
+    "address": "New Manu Temple Road, via Clubhouse Road, Old Manali, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "deluxe_private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "verified_amenities": [
+      "Wi-Fi",
+      "restaurant",
+      "common_room",
+      "parking",
+      "terrace"
+    ],
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.zostel.com/",
+    "source_url": "https://web.staging.zostel.com/zostel/india/zostel-old-manali-goshal-road-mnlh0481/",
+    "verification_status": "property_and_location_identified",
+    "important_notes": "Four-wheelers should use the Goshal Road approach. The alternate Manu Temple Road approach is restricted to pedestrians and two-wheelers.",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 203,
+    "destination_id": 1,
+    "name": "Madpackers Manali",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Old Manali, Apple County",
+    "address": "Apple County, Manu Temple Road, VPO Old Manali, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "verified_amenities": [
+      "Wi-Fi",
+      "lounge",
+      "terrace",
+      "outdoor_seating"
+    ],
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.booking.com/hotel/in/the-madpackers-manali-hostel.html",
+    "source_url": "https://www.booking.com/hotel/in/the-madpackers-manali-hostel.html",
+    "verification_status": "property_and_location_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 204,
+    "destination_id": 1,
+    "name": "DLS Hotel Devlok",
+    "property_type": "hotel",
+    "stay_category": "mid_range",
+    "area": "Hadimba Temple Road, Siyal",
+    "address": "Hadimba Temple Road, Siyal, Manali, Himachal Pradesh 175131, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "deluxe_non_view",
+      "super_deluxe",
+      "family_room",
+      "family_suite"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "verified_amenities": [
+      "Wi-Fi",
+      "restaurant",
+      "parking",
+      "garden",
+      "travel_desk"
+    ],
+    "suitable_for": [
+      "couples",
+      "families",
+      "small_groups"
+    ],
+    "booking_url": "https://www.dlshotels.in/devlok-manali/",
+    "source_url": "https://www.dlshotels.in/devlok-manali/",
+    "verification_status": "property_and_location_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 205,
+    "destination_id": 1,
+    "name": "Woodstock Inn Manali",
+    "property_type": "boutique_hotel",
+    "stay_category": "comfort",
+    "area": "Left Bank, Aleo",
+    "address": "Left Bank, Aleo, Manali, District Kullu, Himachal Pradesh, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "economy_double",
+      "deluxe_double",
+      "superior_double",
+      "family_suite"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "verified_amenities": [
+      "restaurant",
+      "Wi-Fi",
+      "parking"
+    ],
+    "suitable_for": [
+      "couples",
+      "families",
+      "groups"
+    ],
+    "booking_url": "https://www.hotelwoodstockinn.com/",
+    "source_url": "https://www.hotelwoodstockinn.com/",
+    "verification_status": "property_and_location_identified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 206,
+    "destination_id": 2,
+    "name": "The Hosteller Kasol, Parvati Valley",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Sosan, Manikaran Road",
+    "address": "Manikaran Road, near Narayan Temple, Kasol, Sosan, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.thehosteller.com/",
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 207,
+    "destination_id": 2,
+    "name": "The Hosteller Kasol, Old Kasol",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Old Kasol",
+    "address": "Near Kasol Temple, Old Kasol, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.thehosteller.com/",
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 208,
+    "destination_id": 2,
+    "name": "Whoopers Boutique Kasol",
+    "property_type": "boutique_hostel",
+    "stay_category": "mid_range",
+    "area": "Main Market",
+    "address": "Main Market, near Kasol, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "private_room",
+      "dormitory"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "couples",
+      "backpackers",
+      "groups"
+    ],
+    "booking_url": "https://whoopers.in/",
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 209,
+    "destination_id": 2,
+    "name": "Nomads Hostel",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Chojh Village",
+    "address": "Chojh Bridge, Manikaran Road, Chojh Village, Kasol, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 210,
+    "destination_id": 2,
+    "name": "Hotel Kasol Inn",
+    "property_type": "hotel",
+    "stay_category": "mid_range",
+    "area": "Manikaran Road",
+    "address": "Manikaran Road, Kasol, Sosan, Himachal Pradesh 175105, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "double_room",
+      "family_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "couples",
+      "families",
+      "groups"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 211,
+    "destination_id": 3,
+    "name": "Shalom Backpackers Shimla",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "Bemloi, Cart Road",
+    "address": "Hotel Crystal Palace, Cart Road, opposite Mall Parking, Bemloi, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 212,
+    "destination_id": 3,
+    "name": "The Hosteller Shimla",
+    "property_type": "hostel",
+    "stay_category": "budget",
+    "area": "The Mall, Daizy Bank Estate",
+    "address": "Hotel Mehman, near Daizy Bank Estate, The Mall, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "shared_dormitory",
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_bed_or_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "backpackers",
+      "solo_travellers",
+      "groups"
+    ],
+    "booking_url": "https://www.thehosteller.com/",
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 213,
+    "destination_id": 3,
+    "name": "Kumar Guest House",
+    "property_type": "guest_house",
+    "stay_category": "budget",
+    "area": "Ram Bazar",
+    "address": "73/1, Ram Bazar, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "private_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "solo_travellers",
+      "budget_travellers"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 214,
+    "destination_id": 3,
+    "name": "Hotel Himcasa",
+    "property_type": "hotel",
+    "stay_category": "budget",
+    "area": "Old Bus Stand, Cart Road",
+    "address": "Old Bus Stand, Cart Road, opposite Gurudwara, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "double_room",
+      "family_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "couples",
+      "families",
+      "groups"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 215,
+    "destination_id": 3,
+    "name": "Brightland Hotel",
+    "property_type": "hotel",
+    "stay_category": "mid_range",
+    "area": "DC Office Road, Shilli",
+    "address": "DC Office Road, near Army Training Command, Shilli, Shimla, Himachal Pradesh 171001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending_exact_property_geocoding",
+    "room_types": [
+      "double_room",
+      "deluxe_room"
+    ],
+    "price_per_night": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "basis": "per_room_per_night",
+      "status": "date_dependent_not_verified"
+    },
+    "suitable_for": [
+      "couples",
+      "families"
+    ],
+    "booking_url": null,
+    "verification_status": "business_listing_identified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 216,
+    "destination_id": 4,
+    "name": "The Hosteller McLeodganj",
+    "area": "McLeod Ganj",
+    "address": "McLeod Ganj, Dharamshala, Himachal Pradesh 176219",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 217,
+    "destination_id": 4,
+    "name": "Zostel Dharamkot (Bhagsu)",
+    "area": "Upper Bhagsu, Dharamkot",
+    "address": "Upper Bhagsu Nag, Dharamkot, Dharamshala, Himachal Pradesh 176216",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 218,
+    "destination_id": 4,
+    "name": "Utopia Hostels Dharamkot",
+    "area": "Dharamkot",
+    "address": "Dharamkot Road, Bhagsu Nag, McLeod Ganj, Dharamshala, Himachal Pradesh 176216",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 219,
+    "destination_id": 4,
+    "name": "EEVOLVE An Eco Hostel & Cafe",
+    "area": "Dharamkot",
+    "address": "Dharamkot Road, Dharamkot, Dharamshala, Himachal Pradesh 176216",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "eco_hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 220,
+    "destination_id": 4,
+    "name": "Hotel Dhauladhar",
+    "area": "Sudher, Kotwali Bazaar",
+    "address": "Sudher, Dharamshala, Himachal Pradesh 176215",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 221,
+    "destination_id": 5,
+    "name": "The Hosteller Lonavala, City Centre",
+    "area": "Tungarli",
+    "address": "Old Mumbai-Pune Highway, opposite Apollo Garage, Tungarli, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 222,
+    "destination_id": 5,
+    "name": "Zostel Plus Lonavala",
+    "area": "Pawna Lake",
+    "address": "Kailas Farm, Village Apti, Dhamandhara, Maval, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hostel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 223,
+    "destination_id": 5,
+    "name": "Radisson Resort & Spa Lonavala",
+    "area": "Tungarli",
+    "address": "Plot No. 19-21 and 27-29, Gold Valley Sector D, Tungarli, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 224,
+    "destination_id": 5,
+    "name": "Fariyas Resort Lonavala",
+    "area": "Frichley Hills, Tungarli",
+    "address": "Frichley Hill Road, Frichley Hills, Tungarli, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 225,
+    "destination_id": 5,
+    "name": "Mayur Retreat & Spa",
+    "area": "Old Mumbai-Pune Highway",
+    "address": "Old Mumbai-Pune Highway, near L&T Learning Centre, Arsiwalla Villa, Lonavala, Maharashtra 410401, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 226,
+    "destination_id": 6,
+    "name": "Hotel Dreamland",
+    "area": "Main Market",
+    "address": "Main Market, behind S.T. Bus Stand, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 227,
+    "destination_id": 6,
+    "name": "Citrus Chambers Mahabaleshwar",
+    "area": "Near Aaram Chowk",
+    "address": "L.C. Dsouza Road, near Aaram Chowk, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 228,
+    "destination_id": 6,
+    "name": "Evershine Resort & Spa",
+    "area": "Gautam Road",
+    "address": "C.T.S. 182, Gautam Road, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 229,
+    "destination_id": 6,
+    "name": "Brightland Resort & Spa",
+    "area": "Kates Point Road",
+    "address": "Kates Point Road, Old Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 230,
+    "destination_id": 6,
+    "name": "Le Méridien Mahabaleshwar Resort & Spa",
+    "area": "Shindola",
+    "address": "211/212, Mahabaleshwar-Medha Road, Shindola, Maharashtra 412806, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 231,
+    "destination_id": 7,
+    "name": "Westend Hotel Matheran",
+    "area": "R.C. Church Road",
+    "address": "Police Station, R.C. Church Road, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 232,
+    "destination_id": 7,
+    "name": "The Byke Retreat - Brightland",
+    "area": "Maulana Azad Road",
+    "address": "Maulana Azad Road, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 233,
+    "destination_id": 7,
+    "name": "Hotel Panorama",
+    "area": "Kasturba Road",
+    "address": "178, Kasturba Road, near Railway Station Bazaar and Jain Temple, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "hotel",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 234,
+    "destination_id": 7,
+    "name": "Radha Cottage Heritage Resort",
+    "area": "Pandey Road",
+    "address": "Pandey Road, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "heritage_resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 235,
+    "destination_id": 7,
+    "name": "Scarlet Resort Matheran",
+    "area": "Acharya Atre Road",
+    "address": "Police Station, Acharya Atre Road, Matheran, Maharashtra 410102, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "accommodation_type": "resort",
+    "price_per_night": null,
+    "price_status": "not_verified",
+    "booking_url": null,
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 236,
+    "destination_id": 8,
+    "name": "Hotel Jaipur (RSHCL)",
+    "category": "budget",
+    "area": "Bani Park",
+    "address": "Jai Singh Circle, Bani Park, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "restaurant",
+      "parking",
+      "wifi"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 237,
+    "destination_id": 8,
+    "name": "Umaid Bhawan",
+    "category": "heritage",
+    "area": "Bani Park",
+    "address": "D1-2A, Via Bank Road, Behind Collectorate, Bani Park, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "swimming_pool",
+      "restaurant",
+      "wifi",
+      "heritage_property"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 238,
+    "destination_id": 8,
+    "name": "ITC Rajputana, a Luxury Collection Hotel",
+    "category": "luxury",
+    "area": "Gopalbari",
+    "address": "Palace Road, Gopalbari, Jaipur, Rajasthan 302006, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "swimming_pool",
+      "spa",
+      "restaurants",
+      "fitness_centre",
+      "wifi"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 239,
+    "destination_id": 8,
+    "name": "Radisson Hotel Jaipur City Center",
+    "category": "premium",
+    "area": "MI Road",
+    "address": "Khasa Kothi Circle, Mirza Ismail Road, Jaipur, Rajasthan 302001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "swimming_pool",
+      "restaurant",
+      "fitness_centre",
+      "wifi",
+      "parking"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 240,
+    "destination_id": 8,
+    "name": "Jaipur Marriott Hotel",
+    "category": "luxury",
+    "area": "Durgapura",
+    "address": "Ashram Marg, near Jawahar Circle, Durgapura, Jaipur, Rajasthan, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "swimming_pool",
+      "spa",
+      "restaurants",
+      "fitness_centre",
+      "wifi"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 241,
+    "destination_id": 9,
+    "name": "Moustache Udaipur Luxuria",
+    "category": "premium",
+    "area": "Old City",
+    "address": "Plot No. 25-26, near City Palace Road, Navghat, Silawatwari, Udaipur, Rajasthan 313004, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "restaurant",
+      "rooftop",
+      "lake_view"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 242,
+    "destination_id": 9,
+    "name": "Hotel Mukund Villas",
+    "category": "budget",
+    "area": "Gulab Bagh",
+    "address": "16, Gulab Bagh Road, near Hariyali Restaurant, Udaipur, Rajasthan 313001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 243,
+    "destination_id": 9,
+    "name": "Radisson Hotel Udaipur",
+    "category": "premium",
+    "area": "Ashok Nagar",
+    "address": "Lakecity Mall, Ashok Nagar Main Road, Udaipur, Rajasthan 313001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant",
+      "fitness_centre",
+      "parking"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 244,
+    "destination_id": 9,
+    "name": "Trident Udaipur",
+    "category": "luxury",
+    "area": "Haridas Ji Ki Magri",
+    "address": "Malla Talai Chowk, Trident Road, near Lake Pichola, Udaipur, Rajasthan 313004, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "spa",
+      "restaurant",
+      "garden"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 245,
+    "destination_id": 9,
+    "name": "Aurika Udaipur - Luxury by Lemon Tree Hotels",
+    "category": "luxury",
+    "area": "Kala Rohi",
+    "address": "01, Kala Rohi, Rani Road, Udaipur, Rajasthan 313031, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "spa",
+      "restaurant",
+      "hill_view"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 246,
+    "destination_id": 10,
+    "name": "Hotel Heritage House",
+    "category": "mid_range",
+    "area": "Dr. K. L. Achalvanshi Colony",
+    "address": "583, 584, Dr. K. L. Achalvanshi Colony, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "restaurant",
+      "heritage_style"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  },
+  {
+    "id": 247,
+    "destination_id": 10,
+    "name": "Hotel Akashdeep",
+    "category": "budget",
+    "area": "Sadar Bazar",
+    "address": "Near Hanuman Chauraha, Bhaskar Mohalla, Sadar Bazar, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "restaurant",
+      "tour_assistance"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "budget"
+  },
+  {
+    "id": 248,
+    "destination_id": 10,
+    "name": "Hotel Golden Haveli",
+    "category": "premium",
+    "area": "Postal Colony",
+    "address": "Bera Road, Postal Colony, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "rooftop",
+      "restaurant"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 249,
+    "destination_id": 10,
+    "name": "Suryagarh Jaisalmer",
+    "category": "luxury",
+    "area": "Sam Road",
+    "address": "Kahala Phata, Jaisalmer-Sam-Dhanana Road, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "spa",
+      "restaurant",
+      "heritage_architecture"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 250,
+    "destination_id": 10,
+    "name": "Hotel Pol Haveli",
+    "category": "heritage",
+    "area": "Malka Pol",
+    "address": "90, Geeta Ashram Road, near Hanuman Circle, Malka Pol, Jaisalmer, Rajasthan 345001, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "restaurant",
+      "rooftop",
+      "fort_view"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 251,
+    "destination_id": 11,
+    "name": "Novotel Goa Candolim",
+    "category": "premium",
+    "area": "Candolim",
+    "address": "Anna Waddo, Main Candolim Road, Candolim, Goa 403515, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant",
+      "fitness_centre"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 252,
+    "destination_id": 11,
+    "name": "Novotel Goa Resort & Spa",
+    "category": "luxury",
+    "area": "Candolim",
+    "address": "Pintos Vaddo, off Candolim Road, Candolim, Goa 403515, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "spa",
+      "restaurant",
+      "fitness_centre"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 253,
+    "destination_id": 11,
+    "name": "Ramada by Wyndham Goa Arpora",
+    "category": "premium",
+    "area": "Arpora",
+    "address": "No. 18, Nagoa, Bardez, Arpora, Goa 403516, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant",
+      "spa",
+      "fitness_centre"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "premium"
+  },
+  {
+    "id": 254,
+    "destination_id": 11,
+    "name": "ibis Styles Goa Vagator",
+    "category": "premium",
+    "area": "Vagator",
+    "address": "Chapora Fort Road, Anjuna, Goa 403509, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant",
+      "parking"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "comfort"
+  },
+  {
+    "id": 255,
+    "destination_id": 11,
+    "name": "Resort De Coração",
+    "category": "mid_range",
+    "area": "Calangute",
+    "address": "Gauravaddo, near St. Anthony Chapel, Calangute, Goa 403516, India",
+    "latitude": null,
+    "longitude": null,
+    "coordinate_status": "pending",
+    "price_per_night": null,
+    "amenities": [
+      "wifi",
+      "swimming_pool",
+      "restaurant",
+      "bar"
+    ],
+    "booking_url": null,
+    "price_status": "not_verified",
+    "recommendation_tier": "balanced"
+  }
+]

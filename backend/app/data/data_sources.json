@@ -1,0 +1,98 @@
+
+[
+  {
+    "source_id": "HP_TOURISM_MANALI",
+    "name": "Himachal Pradesh Tourism - Manali",
+    "url": "https://himachaltourism.gov.in/destination/manali/",
+    "source_type": "official_government",
+    "covers": [
+      "attraction_names",
+      "regional_distances",
+      "destination_information",
+      "seasonal_context"
+    ],
+    "reliability": "high",
+    "notes": "Primary source for Manali attractions and official tourism information."
+  },
+  {
+    "source_id": "KULLU_DISTRICT_POI",
+    "name": "Kullu District Administration - Places of Interest",
+    "url": "https://hpkullu.nic.in/places-of-interest/",
+    "source_type": "official_government",
+    "covers": [
+      "attraction_names",
+      "regional_distances",
+      "historical_information",
+      "geographical_context"
+    ],
+    "reliability": "high",
+    "notes": "Government district information covering locations around Manali and Kullu."
+  },
+  {
+    "source_id": "INCREDIBLE_INDIA_MANALI",
+    "name": "Incredible India - Manali",
+    "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali",
+    "source_type": "official_tourism",
+    "covers": [
+      "attraction_information",
+      "cultural_information",
+      "visitor_experiences",
+      "destination_context"
+    ],
+    "reliability": "high",
+    "notes": "Government tourism portal with destination and attraction descriptions."
+  },
+  {
+    "source_id": "INCREDIBLE_INDIA_NAGGAR",
+    "name": "Incredible India - Naggar",
+    "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali/naggar",
+    "source_type": "official_tourism",
+    "covers": [
+      "Naggar Castle",
+      "Nicholas Roerich Art Gallery",
+      "Jana Falls",
+      "regional_experiences"
+    ],
+    "reliability": "high",
+    "notes": "Useful for planning the Naggar excursion."
+  },
+  {
+    "source_id": "INCREDIBLE_INDIA_NEHRU_KUND",
+    "name": "Incredible India - Nehru Kund",
+    "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali/nehru-kund",
+    "source_type": "official_tourism",
+    "covers": [
+      "Nehru Kund",
+      "nearby_attractions"
+    ],
+    "reliability": "high",
+    "notes": "Supports Nehru Kund and nearby Manali attraction information."
+  },
+  {
+    "source_id": "HP_FOREST_MANALI",
+    "name": "Himachal Pradesh Forest Department - Manali Wildlife Sanctuary",
+    "url": "https://hpforest.gov.in/",
+    "source_type": "official_government",
+    "covers": [
+      "wildlife_sanctuary",
+      "protected_area",
+      "ecological_information"
+    ],
+    "reliability": "high",
+    "notes": "Use the relevant Forest Department documents for sanctuary boundaries and ecological information."
+  },
+  {
+    "source_id": "OSM",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "source_type": "open_geographic_database",
+    "covers": [
+      "coordinates",
+      "geographical_features",
+      "road_network",
+      "location_verification"
+    ],
+    "reliability": "medium",
+    "notes": "Coordinates and mapped features should be checked against the actual named attraction and its entrance where possible."
+  }
+]

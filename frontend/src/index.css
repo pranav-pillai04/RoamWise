@@ -1,0 +1,777 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #f4f7f2;
+  background: #0b1412;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0b1412;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* RoamWise dark planner area */
+
+.rw-planning-area {
+  color: #f4f7f2;
+}
+
+.rw-planner,
+.rw-itinerary {
+  background: #111e19;
+  border: 1px solid #293a32;
+  color: #f4f7f2;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+}
+
+.rw-planner {
+  background:
+    radial-gradient(circle at top right, rgba(213, 243, 106, 0.055), transparent 32%),
+    #111e19;
+}
+
+/* Planner headings and labels */
+
+.rw-planner h2,
+.rw-planner h3,
+.rw-itinerary h2,
+.rw-itinerary h3,
+.rw-itinerary h4:not(.rw-route-location) {
+  color: #f4f7f2 !important;
+}
+
+.rw-planner label {
+  color: #73907b !important;
+}
+
+.rw-planner p,
+.rw-itinerary p {
+  color: #a1ada5;
+}
+
+/* Form fields */
+
+.rw-planner input,
+.rw-planner select {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #35483e;
+  border-radius: 13px;
+  background: #182720;
+  color: #f4f7f2;
+  padding: 12px 15px;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease,
+    background 180ms ease;
+}
+
+.rw-planner input::placeholder {
+  color: #718078;
+}
+
+.rw-planner input:focus,
+.rw-planner select:focus {
+  border-color: #d5f36a;
+  background: #1b2d24;
+  box-shadow: 0 0 0 3px rgba(213, 243, 106, 0.1);
+}
+
+.rw-planner input[type="date"] {
+  color-scheme: dark;
+}
+
+.rw-planner select option {
+  background: #182720;
+  color: #f4f7f2;
+}
+
+/* Planner travel-style and interest buttons */
+
+.rw-planner button[type="button"] {
+  border: 1px solid #35483e;
+  background: #182720;
+  color: #c3cec6;
+  transition: all 180ms ease;
+}
+
+.rw-planner button[type="button"]:hover {
+  border-color: #a8c94f;
+  color: #d5f36a;
+  transform: translateY(-1px);
+}
+
+/* Primary generate button */
+
+.rw-planner button[type="submit"] {
+  border: 0;
+  background: #d5f36a;
+  color: #142019;
+  box-shadow: 0 8px 25px rgba(213, 243, 106, 0.12);
+  transition: all 180ms ease;
+}
+
+.rw-planner button[type="submit"]:hover {
+  background: #e3ff86;
+  transform: translateY(-2px);
+}
+
+.rw-planner button[type="submit"]:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Planner icon and badge surfaces */
+
+.rw-planner [class*="bg-[#eff6d9]"],
+.rw-planner [class*="bg-[#f1f4eb]"] {
+  background: rgba(213, 243, 106, 0.12) !important;
+  color: #d5f36a !important;
+}
+
+/* Itinerary header */
+
+.rw-itinerary {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(213, 243, 106, 0.07), transparent 30%),
+    #111e19;
+}
+
+.rw-itinerary > div:first-child {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #293a32;
+}
+
+.rw-itinerary > div:first-child > p:first-child {
+  color: #d5f36a !important;
+  letter-spacing: 0.2em;
+}
+
+/* Override old light-theme Tailwind text utilities inside itinerary */
+
+.rw-itinerary [class*="text-[#17221b]"],
+.rw-itinerary [class*="text-gray-900"] {
+  color: #f4f7f2 !important;
+}
+
+.rw-itinerary [class*="text-gray-600"],
+.rw-itinerary [class*="text-gray-500"],
+.rw-itinerary [class*="text-gray-400"] {
+  color: #a1ada5 !important;
+}
+
+.rw-itinerary [class*="text-[#718d37]"] {
+  color: #c5e76a !important;
+}
+
+/* Day cards */
+
+.rw-day-card {
+  background: #16251e;
+  border-color: #304238;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.rw-day-card:hover {
+  border-color: #718d37;
+  transform: translateY(-2px);
+}
+
+.rw-day-card > div:first-child {
+  padding-bottom: 15px;
+  border-bottom: 1px solid #2b3c32;
+}
+
+.rw-day-card [class*="bg-[#eff6d9]"] {
+  background: rgba(213, 243, 106, 0.12) !important;
+  color: #d5f36a !important;
+}
+
+/* Attraction cards */
+
+.rw-place-card {
+  background: #1b2b23;
+  border: 1px solid #293d31;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.rw-place-card:hover {
+  background: #203329;
+  border-color: #718d37;
+}
+
+/* Recommendation cards */
+
+.rw-recommendation-card {
+  background: #16251e;
+  border-color: #304238;
+  transition: all 180ms ease;
+}
+
+.rw-recommendation-card:hover {
+  background: #1b2d24;
+  border-color: #718d37;
+  transform: translateY(-3px);
+}
+
+.rw-recommendation-card a {
+  color: #d5f36a !important;
+}
+
+.rw-itinerary [class*="bg-[#f8f9f5]"],
+.rw-itinerary [class*="bg-white"] {
+  background: #1b2b23 !important;
+}
+
+.rw-itinerary [class*="border-gray-200"],
+.rw-itinerary [class*="border-gray-100"] {
+  border-color: #304238 !important;
+}
+
+/* Transport cards and hub details */
+
+.rw-itinerary [class*="rounded-xl"][class*="p-4"] {
+  border-radius: 14px;
+}
+
+.rw-itinerary a:hover {
+  color: #e3ff86;
+}
+
+/* AI guide */
+
+.rw-ai-panel {
+  background:
+    radial-gradient(circle at top right, rgba(213, 243, 106, 0.07), transparent 35%),
+    #16251e;
+  border-color: #3b5142;
+}
+
+.rw-ai-panel h2 {
+  color: #f4f7f2 !important;
+}
+
+.ai-guide {
+  color: #d5ded7;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.ai-guide h1,
+.ai-guide h2,
+.ai-guide h3,
+.ai-guide h4 {
+  color: #e5f0e7;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.ai-guide h1 {
+  font-size: 1.8rem;
+}
+
+.ai-guide h2 {
+  font-size: 1.5rem;
+}
+
+.ai-guide h3 {
+  font-size: 1.2rem;
+}
+
+.ai-guide p {
+  color: #b8c5bc;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.ai-guide ul,
+.ai-guide ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.ai-guide li {
+  color: #c5d0c8;
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+}
+
+.ai-guide li::marker {
+  color: #d5f36a;
+}
+
+.ai-guide strong {
+  color: #e4f3b0;
+  font-weight: 650;
+}
+
+.ai-guide a {
+  color: #d5f36a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ai-guide table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.875rem;
+}
+
+.ai-guide th,
+.ai-guide td {
+  border: 1px solid #35483e;
+  padding: 0.85rem;
+  text-align: left;
+}
+
+.ai-guide th {
+  background: #24382b;
+  color: #e4f3b0;
+  font-weight: 650;
+}
+
+.ai-guide td {
+  background: #192920;
+  color: #c5d0c8;
+}
+
+.ai-guide blockquote {
+  border-left: 3px solid #d5f36a;
+  background: #1b2b23;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+  border-radius: 0 12px 12px 0;
+}
+
+.ai-guide hr {
+  margin: 1.75rem 0;
+  border-color: #35483e;
+}
+
+/* Responsive refinements */
+
+@media (max-width: 640px) {
+  .rw-planning-area {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .rw-planner,
+  .rw-itinerary {
+    border-radius: 22px;
+    padding: 20px;
+  }
+
+  .rw-ai-panel {
+    padding: 18px;
+  }
+
+  .ai-guide table {
+    font-size: 0.8rem;
+  }
+
+  .ai-guide th,
+  .ai-guide td {
+    padding: 0.6rem;
+  }
+}
+
+.rw-planner button[type="button"][class*="bg-[#17221b]"] {
+  background: #d5f36a !important;
+  border-color: #d5f36a !important;
+  color: #142019 !important;
+}
+
+
+/* ===== ROAMWISE SAGE PLANNER ===== */
+
+.rw-planner {
+  background: linear-gradient(
+    145deg,
+    #ced7c6 0%,
+    #bfcab9 100%
+  ) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.22);
+  color: #19271e !important;
+}
+
+.rw-planner h2,
+.rw-planner h3 {
+  color: #19271e !important;
+}
+
+.rw-planner p,
+.rw-planner label {
+  color: #536456 !important;
+}
+
+/* Form fields */
+.rw-planner input,
+.rw-planner select {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid #d2dfca !important;
+  color: #26382c !important;
+  box-shadow: 0 2px 8px rgba(30, 55, 35, 0.035);
+}
+
+.rw-planner input:focus,
+.rw-planner select:focus {
+  background: #ffffff !important;
+  border-color: #91ad55 !important;
+  box-shadow: 0 0 0 3px rgba(145, 173, 85, 0.16);
+}
+
+.rw-planner input::placeholder {
+  color: #89968a;
+}
+
+.rw-planner select option {
+  background: #edf3e4;
+  color: #26382c;
+}
+
+/* Travel style and interest buttons */
+.rw-planner button[type="button"] {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid #d2dfca;
+  color: #455749;
+}
+
+.rw-planner button[type="button"]:hover {
+  background: #f8fbf3;
+  border-color: #91ad55;
+  color: #526d31;
+}
+
+/* Selected buttons */
+.rw-planner button[type="button"][class*="bg-[#17221b]"] {
+  background: #23392b !important;
+  color: #e1f58b !important;
+  border-color: #23392b !important;
+}
+
+/* Generate button */
+.rw-planner button[type="submit"] {
+  background: #23392b !important;
+  color: #e9f4cf !important;
+}
+
+.rw-planner button[type="submit"]:hover {
+  background: #304b35 !important;
+}
+
+
+/* ===== GLASSMORPHISM ITINERARY CARDS ===== */
+
+.rw-day-card,
+.rw-recommendation-card,
+.rw-place-card {
+  background: rgba(31, 52, 41, 0.66) !important;
+  border: 1px solid rgba(190, 220, 166, 0.13) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.035);
+
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    background 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.rw-day-card:hover,
+.rw-recommendation-card:hover,
+.rw-place-card:hover {
+  background: rgba(42, 67, 49, 0.82) !important;
+  border-color: rgba(213, 243, 106, 0.35) !important;
+  transform: translateY(-3px);
+
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Slightly softer inner attraction surfaces */
+.rw-place-card {
+  border-radius: 15px;
+}
+
+/* Itinerary section separation */
+.rw-itinerary {
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(213, 243, 106, 0.055),
+      transparent 40%
+    ),
+    rgba(17, 30, 25, 0.94) !important;
+
+  border: 1px solid rgba(190, 220, 166, 0.15);
+}
+
+
+/* ===== FIX PLANNER INPUT PLACEHOLDER VISIBILITY ===== */
+
+.rw-planner input::placeholder,
+.rw-planner textarea::placeholder {
+  color: #718174 !important;
+  opacity: 1 !important;
+}
+
+/* Select placeholder / default option */
+.rw-planner select {
+  color: #26382c !important;
+  opacity: 1 !important;
+}
+
+/* Input text */
+.rw-planner input,
+.rw-planner textarea {
+  color: #26382c !important;
+}
+
+/* Date input text and calendar icon */
+.rw-planner input[type="date"] {
+  color: #26382c !important;
+}
+
+.rw-planner input[type="date"]::-webkit-datetime-edit {
+  color: #26382c !important;
+}
+
+.rw-planner input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/* Dropdown options */
+.rw-planner select option {
+  color: #26382c !important;
+  background: #edf3e4 !important;
+}
+
+
+/* ===== ROAMWISE PLANNER CONTROL FIXES ===== */
+
+.rw-planner input,
+.rw-planner select {
+  color: #26382c !important;
+}
+
+.rw-planner input::placeholder {
+  color: #718174 !important;
+  opacity: 1;
+}
+
+.rw-planner input[type="date"] {
+  color-scheme: light;
+}
+
+.rw-planner input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+  filter: none;
+  cursor: pointer;
+}
+
+
+
+/* ===== FINAL PREMIUM GLASS AI ITINERARY ===== */
+
+/* Main generated itinerary */
+.rw-itinerary {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 10% 0%,
+      rgba(91, 145, 105, 0.20),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(51, 105, 76, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(17, 43, 32, 0.96),
+      rgba(10, 29, 23, 0.97),
+      rgba(20, 48, 36, 0.95)
+    ) !important;
+
+  border: 1px solid rgba(180, 211, 176, 0.20) !important;
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Day, attraction and recommendation glass cards */
+.rw-day-card,
+.rw-recommendation-card,
+.rw-place-card {
+  background: rgba(31, 52, 41, 0.66) !important;
+  border: 1px solid rgba(190, 220, 166, 0.15) !important;
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.035);
+
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    background 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.rw-day-card:hover,
+.rw-recommendation-card:hover,
+.rw-place-card:hover {
+  background: rgba(42, 67, 49, 0.82) !important;
+  border-color: rgba(190, 220, 166, 0.35) !important;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* AI Guide integrated glass panel */
+.rw-ai-panel {
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(91, 145, 105, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(45, 77, 57, 0.78),
+      rgba(18, 45, 33, 0.90)
+    ) !important;
+
+  border: 1px solid rgba(190, 220, 166, 0.24) !important;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Keep AI Guide typography readable */
+.ai-guide {
+  color: #dce8dc;
+}
+
+/* Pale sage route cards */
+.rw-route-card {
+  background: #e8f0e3 !important;
+  border: 1px solid #d3e1ce !important;
+  color: #26382c !important;
+}
+
+.rw-route-card,
+.rw-route-card * {
+  color: #26382c !important;
+}
+
+/* Responsive glass surfaces */
+@media (max-width: 640px) {
+  .rw-itinerary {
+    border-radius: 22px;
+  }
+
+  .rw-ai-panel {
+    border-radius: 16px;
+  }
+}
+
+/* ===== ITINERARY MAP — DARK GREEN THEME ===== */
+
+.rw-map-container {
+  background: linear-gradient(135deg, #142c21, #1c3829);
+  border: 1px solid rgba(190, 220, 166, 0.2);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.rw-map-header,
+.rw-map-filters,
+.rw-map-travel-details {
+  background: linear-gradient(
+    135deg,
+    rgba(24, 49, 36, 0.98),
+    rgba(17, 39, 29, 0.98)
+  );
+  border-color: rgba(190, 220, 166, 0.15);
+}
+
+.rw-map-travel-details h4 {
+  color: #edf4eb;
+}
+
+.rw-map-travel-details h5 {
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .rw-map-container {
+    border-radius: 16px;
+  }
+
+  .rw-map-header,
+  .rw-map-filters,
+  .rw-map-travel-details {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
